@@ -39,8 +39,9 @@ Every chess endgame of up to 5 pieces (both kings included), with the **exact di
 - **Not compressed** (the zips are *stored*): the files are LZMA-compressed already; 7-Zip at its best
   setting saved 0.23 %.
 - Format: signature 556683, LZMA, 4 KB blocks, piece order chosen per endgame. It needs the Felicity
-  prober of 2026-10-19 or later (the one in Banksia GUI); older probers, the public
-  [FelicityEgtb](https://github.com/nguyenpham/FelicityEgtb)'s among them, refuse these files.
+  prober of 2026-10-19 or later: [Felicity EGTB 1.0](https://github.com/nguyenpham/FelicityEgtb)
+  (`src/fegtb`) and the one in Banksia GUI. Older probers, including the 2024 FelicityEgtb code, refuse
+  these files.
 - Each file has its own checksum in its header (bytes 112-127, stamped 2026-10-30). `SHA256SUMS.txt`
   lists the zips and every file in them.
 - Checked before publishing (2026-11-22): unpacked with Windows' `tar`, `fegtbsum verify` found the 145
